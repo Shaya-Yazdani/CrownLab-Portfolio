@@ -1,0 +1,5 @@
+single_run: exit=0, rows=1, expected=1
+batch_small: exit=0, rows=6, expected=6
+edge_cases: exit=0, rows=4, expected=4
+invalid_elite: exit=1, rows=0, expected=0
+invalid_syntax: exit=1, rows=0, expected=0

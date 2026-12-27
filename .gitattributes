@@ -1,0 +1,7 @@
+# Keep the original Linux bytes and the separately recorded Windows bytes.
+/experiments/configurations/** -text
+/experiments/raw_results/** -text
+/experiments/windows_v3.1/** -text
+/CrownLab_Dashboard.html text eol=lf
+/tools/dashboard_template.html text eol=lf
+/Makefile text eol=lf

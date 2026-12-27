@@ -1,0 +1,2 @@
+label,method,mutation,n,population,max_generations,budget,crossover,mutation_rate,elite,tournament,seed_start,repetitions
+Bad,broken

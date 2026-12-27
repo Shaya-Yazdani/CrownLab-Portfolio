@@ -1,0 +1,2 @@
+label,method,mutation,n,population,max_generations,budget,crossover,mutation_rate,elite,tournament,seed_start,repetitions
+Bad,tournament,swap,8,21,100,500,0.9,0.15,21,3,42,1

@@ -1,0 +1,11 @@
+generation,best,average,worst,evaluations,phase,individuals,best_so_far
+0,1,4.925000,11,80,complete,80,1
+1,1,4.262500,11,158,complete,80,1
+2,1,4.300000,8,236,complete,80,1
+3,1,4.400000,10,314,complete,80,1
+4,1,4.175000,11,392,complete,80,1
+5,1,3.825000,8,470,complete,80,1
+6,1,3.737500,9,548,complete,80,1
+7,1,3.737500,8,626,complete,80,1
+8,1,3.675000,10,704,complete,80,1
+9,0,3.213115,11,763,partial_final,61,0

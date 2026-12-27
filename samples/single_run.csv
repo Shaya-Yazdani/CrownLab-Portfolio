@@ -1,0 +1,2 @@
+label,method,mutation,n,population,max_generations,budget,crossover,mutation_rate,elite,tournament,seed_start,repetitions
+Demo,tournament,swap,8,80,100000,15000,0.9,0.15,2,3,20261214,1
